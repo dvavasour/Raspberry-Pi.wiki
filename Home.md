@@ -1,0 +1,3 @@
+2019-10-16
+Downloading Raspian version "September 2019"
+Need to remember how I copy stuff onto SD disc from Windows...
